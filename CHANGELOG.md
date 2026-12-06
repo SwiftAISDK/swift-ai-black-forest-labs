@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.2
+## 1.3.0
 
-- Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/black-forest-labs 2.0.87 to 2.0.89. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
-  Compatibility: Source-compatible request identity refresh.
+- Distinguish FLUX 3.1 Image and Klein, including dimensions, resolution presets, mode, seed and steps. Upstream evidence reviewed against @ai-sdk/black-forest-labs 2.0.92.
+  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0. Use a Klein model ID for seed and steps.

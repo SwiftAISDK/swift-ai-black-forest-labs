@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-black-forest-labs",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/black-forest-labs 2.0.87 to 2.0.89. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Distinguish FLUX 3.1 Image and Klein, including dimensions, resolution presets, mode, seed and steps. Upstream evidence reviewed against @ai-sdk/black-forest-labs 2.0.92.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0. Use a Klein model ID for seed and steps."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-black-forest-labs",
   "upstream": [
     {
       "name": "@ai-sdk/black-forest-labs",
-      "reviewedVersion": "2.0.89",
+      "reviewedVersion": "2.0.92",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.blackForestLabs`, `BlackForestLabsImageModel`, `BlackForestLabsVideoModel`, `AsyncVideoModel`, `BlackForestLabsVideoModelTests.swift`, `BlackForestLabsVideoOperationTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.blackForestLabs`, `BlackForestLabsImageModel`, `BlackForestLabsVideoModel`, `AsyncVideoModel`, `BlackForestLabsVideoModelTests.swift`, `BlackForestLabsVideoOperationTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-IjF0TY4znz1ip09cJhn9WjhbA149qIvW06Vse55OnEoPko3FkILa6bSNE9/OoFdRwECTQwTGkVESsDD13IwnCg==",
-      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.89",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-iSJRC4CNvm0zgWSFswlQnL1Rx7z7nsDMCRZOwjIUNUm8xX5aGvGS3YBg4Y0foFIoDr+Bl2KK78iQaUqNEm0sVw==",
+      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.92",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -58,7 +58,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Porting/map.json",
-      "sha256": "7a995c633f70e0a4375dc2c75277a314ce446ba2731f1cda45d7b65aa8c71ca0"
+      "sha256": "46fb00d0313d630bc9c8fddb90d23854d3e0967c26e21c04ab0afedfeddd918d"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/README.md",
@@ -66,11 +66,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Sources/SwiftAIBlackForestLabs/BlackForestLabsMediaModels.swift",
-      "sha256": "a26307d34da299b184adbfaa5d3f0ba48bedc36c8946ec6e403d117448eadd04"
+      "sha256": "0909d216ae3f53f1dbb28f5407ba6c97f799b7a4d4e5387a2a8111251d87e1c8"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Sources/SwiftAIBlackForestLabs/BlackForestLabsProvider.swift",
-      "sha256": "b932eb6b5c47ef51ce15203cd9efc07023ff2f89c7f48d4654d38f2a0c380d64"
+      "sha256": "d566bcf37d0b0a2ca4096d5c5b4395a09d9ee6dba987964d908d0cc0b43940b1"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Sources/SwiftAIBlackForestLabs/BlackForestLabsVideoModel.swift",
@@ -81,12 +81,20 @@
       "sha256": "68560c20f0548989bc8559a482abba7105a85b5b2e51f90567162ba7884dbec5"
     },
     {
+      "canonicalPath": "Packages/swift-ai-black-forest-labs/Sources/SwiftAIBlackForestLabs/PublishedModelCapabilities.swift",
+      "sha256": "d22251db9f17205b92b4fa054a372fd26595ca6011d5c4335a4e5e7bb4d82ac9"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-black-forest-labs/Tests/SwiftAIBlackForestLabsTests/BlackForestLabsFlux31UpstreamTests.swift",
+      "sha256": "befb534513bdf767c4844e1f38b2f0ec29499252b12d944f2716ca3712d53c5b"
+    },
+    {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Tests/SwiftAIBlackForestLabsTests/BlackForestLabsProviderTests.swift",
-      "sha256": "f6fb50d07cb8d438fe54bab88fd066e484dd5a89397ec21fdc1351dcb2c4b6b8"
+      "sha256": "c4a2395cbbb2a10c9048553189ae3bf6dd412a87e9f4f8356c3fa882d6aab43d"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoModelTests.swift",
-      "sha256": "418b82f31055026a0f074893e1c2c5d7292504f9958de795c87094383569c439"
+      "sha256": "ab63a58769bd255aa01bbc1dadfe9e712508a89a446273770628e85c64efe826"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoOperationTests.swift",

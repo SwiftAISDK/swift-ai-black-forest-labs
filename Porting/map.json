@@ -21,9 +21,11 @@
       "Sources/SwiftAIBlackForestLabs/BlackForestLabsMediaModels.swift",
       "Sources/SwiftAIBlackForestLabs/BlackForestLabsProvider.swift",
       "Sources/SwiftAIBlackForestLabs/BlackForestLabsVideoModel.swift",
-      "Sources/SwiftAIBlackForestLabs/ImageInputCapabilities.swift"
+      "Sources/SwiftAIBlackForestLabs/ImageInputCapabilities.swift",
+      "Sources/SwiftAIBlackForestLabs/PublishedModelCapabilities.swift"
     ],
     "tests": [
+      "Tests/SwiftAIBlackForestLabsTests/BlackForestLabsFlux31UpstreamTests.swift",
       "Tests/SwiftAIBlackForestLabsTests/BlackForestLabsProviderTests.swift",
       "Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoModelTests.swift",
       "Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoOperationTests.swift",
