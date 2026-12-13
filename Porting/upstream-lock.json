@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/black-forest-labs",
-      "reviewedVersion": "2.0.92",
+      "reviewedVersion": "2.0.96",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.blackForestLabs`, `BlackForestLabsImageModel`, `BlackForestLabsVideoModel`, `AsyncVideoModel`, `BlackForestLabsVideoModelTests.swift`, `BlackForestLabsVideoOperationTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-black-forest-labs/Porting/upstream-tests.json and Tests/SwiftAISDKTests/MediaOperationCompatibilityTests.swift",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-iSJRC4CNvm0zgWSFswlQnL1Rx7z7nsDMCRZOwjIUNUm8xX5aGvGS3YBg4Y0foFIoDr+Bl2KK78iQaUqNEm0sVw==",
-      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.92",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-yFv5HnASagB7NLhlljdQDsOTg6YJyloDuxvUWSVBjMX9IVA5OmMW9HVe8HQn+Fp7XwP8CqxFU0vYSS661E1mZg==",
+      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.96",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Generate FLUX 3.1 video with speed modes, typed references, a start frame and pixel-based resolution selection up to UHD. The flux-3-video ID retains draft, keyframe and legacy resolution behavior. Unlisted video IDs use the FLUX 3.1 request format."
     }
   ]
 }

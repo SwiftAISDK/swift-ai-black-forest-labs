@@ -23,6 +23,6 @@
         "description": "Fallback API key, read when `BFL_API_KEY` is not set."
       }
     ],
-    "notes": "FLUX image generation and editing and FLUX 3 video generation from Black Forest Labs. Jobs are submitted and polled until the result is ready; the request protocol and available options depend on the model family."
+    "notes": "FLUX image generation and editing, FLUX 3 video with draft enhancement, and FLUX 3.1 video with typed audio, video and image references. Video tasks support start and status calls."
   }
 ]

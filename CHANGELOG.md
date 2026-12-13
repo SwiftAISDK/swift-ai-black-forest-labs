@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0
+## 1.4.0
 
-- Distinguish FLUX 3.1 Image and Klein, including dimensions, resolution presets, mode, seed and steps. Upstream evidence reviewed against @ai-sdk/black-forest-labs 2.0.92.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0. Use a Klein model ID for seed and steps.
+- Generate FLUX 3.1 video with speed modes, typed references, a start frame and pixel-based resolution selection up to UHD.
+  Compatibility: The flux-3-video ID retains draft, keyframe and legacy resolution behavior. Unlisted video IDs use the FLUX 3.1 request format.

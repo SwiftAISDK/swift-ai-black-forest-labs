@@ -30,6 +30,7 @@
       "Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoModelTests.swift",
       "Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoOperationTests.swift",
       "Tests/SwiftAIBlackForestLabsTests/FixtureDownloadTransport.swift",
+      "Tests/SwiftAIBlackForestLabsTests/Flux31VideoUpstreamTests.swift",
       "Tests/SwiftAIBlackForestLabsTests/TestSupport.swift",
       "Tests/SwiftAIBlackForestLabsTests/Weekly20261101CredentialsTests.swift",
       "Tests/SwiftAIBlackForestLabsTests/Weekly20261108WebhookTests.swift"
