@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.0
+## 1.4.1
 
-- Generate FLUX 3.1 video with speed modes, typed references, a start frame and pixel-based resolution selection up to UHD.
-  Compatibility: The flux-3-video ID retains draft, keyframe and legacy resolution behavior. Unlisted video IDs use the FLUX 3.1 request format.
+- Refresh @ai-sdk/black-forest-labs request identification.
+  Compatibility: Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0.

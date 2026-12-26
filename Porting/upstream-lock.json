@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/black-forest-labs",
-      "reviewedVersion": "2.0.96",
+      "reviewedVersion": "2.0.103",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-black-forest-labs/Porting/upstream-tests.json and Tests/SwiftAISDKTests/MediaOperationCompatibilityTests.swift",
+      "evidence": "Packages/swift-ai-black-forest-labs/Porting/map.json and the package test suite. Matching-release comparison for 2.0.96 to 2.0.103.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-yFv5HnASagB7NLhlljdQDsOTg6YJyloDuxvUWSVBjMX9IVA5OmMW9HVe8HQn+Fp7XwP8CqxFU0vYSS661E1mZg==",
-      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.96",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-NcEb6u+x3HtaUSM6REPXNsgPI5NkNi39iXmju9C6euFn0xUndQgNO2QOfcnn5auXDmsEWXgbk6Kki4rOH0h8WQ==",
+      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.103",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Generate FLUX 3.1 video with speed modes, typed references, a start frame and pixel-based resolution selection up to UHD. The flux-3-video ID retains draft, keyframe and legacy resolution behavior. Unlisted video IDs use the FLUX 3.1 request format."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ]
 }

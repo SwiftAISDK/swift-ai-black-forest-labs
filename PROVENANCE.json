@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-black-forest-labs",
-  "version": "1.4.0",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.4.1",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Generate FLUX 3.1 video with speed modes, typed references, a start frame and pixel-based resolution selection up to UHD.",
-      "compatibility": "The flux-3-video ID retains draft, keyframe and legacy resolution behavior. Unlisted video IDs use the FLUX 3.1 request format."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/black-forest-labs request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-black-forest-labs",
   "upstream": [
     {
       "name": "@ai-sdk/black-forest-labs",
-      "reviewedVersion": "2.0.96",
+      "reviewedVersion": "2.0.103",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-black-forest-labs/Porting/upstream-tests.json and Tests/SwiftAISDKTests/MediaOperationCompatibilityTests.swift",
+      "evidence": "Packages/swift-ai-black-forest-labs/Porting/map.json and the package test suite. Matching-release comparison for 2.0.96 to 2.0.103.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-yFv5HnASagB7NLhlljdQDsOTg6YJyloDuxvUWSVBjMX9IVA5OmMW9HVe8HQn+Fp7XwP8CqxFU0vYSS661E1mZg==",
-      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.96",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-NcEb6u+x3HtaUSM6REPXNsgPI5NkNi39iXmju9C6euFn0xUndQgNO2QOfcnn5auXDmsEWXgbk6Kki4rOH0h8WQ==",
+      "sourceRef": "npm:@ai-sdk/black-forest-labs@2.0.103",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Generate FLUX 3.1 video with speed modes, typed references, a start frame and pixel-based resolution selection up to UHD. The flux-3-video ID retains draft, keyframe and legacy resolution behavior. Unlisted video IDs use the FLUX 3.1 request format."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Sources/SwiftAIBlackForestLabs/BlackForestLabsProvider.swift",
-      "sha256": "46c86d7f05ffb779a03cdce57895db153717fcbd9b2dc23579ce3e62f5d2dc35"
+      "sha256": "621e17ca415ebc39fe0150311b455a9478de6eac9513ac81ce4e0ee8aac14889"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Sources/SwiftAIBlackForestLabs/BlackForestLabsVideoModel.swift",
@@ -94,11 +94,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Tests/SwiftAIBlackForestLabsTests/BlackForestLabsProviderTests.swift",
-      "sha256": "849e93c3baeea4361b41f54ddd48261acfff1a9705447a915b9652e3efa41a38"
+      "sha256": "687e1f4ad8cf90e6aadf3f3d4185796de241754e20563d325f45ba3a03414476"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoModelTests.swift",
-      "sha256": "f6bbb90023325da51b02f485cbdc1b6476e7669000ecd470a9ed0690e7a7f59f"
+      "sha256": "afcb7d8469ff7328f2371f9dbbf09412c548be479d09702d09ced67ec59ce6d7"
     },
     {
       "canonicalPath": "Packages/swift-ai-black-forest-labs/Tests/SwiftAIBlackForestLabsTests/BlackForestLabsVideoOperationTests.swift",
